@@ -48,13 +48,13 @@ The `data/` folder includes the following datasets:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/nmr-codes/Analysing-pharmaceutical-sales-data.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd your-repository-name
+cd Analysing-pharmaceutical-sales-data
 ```
 
 ### 3. Install Required Libraries
